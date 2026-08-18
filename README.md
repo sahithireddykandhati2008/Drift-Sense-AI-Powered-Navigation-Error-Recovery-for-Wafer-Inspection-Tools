@@ -1,0 +1,2 @@
+# Drift-Sense-AI-Powered-Navigation-Error-Recovery-for-Wafer-Inspection-Tools
+Drift-Sense is an AI-powered navigation-error recovery system for wafer inspection tools. It detects positional drift, identifies navigation errors, and automatically recommends corrective actions. By improving accuracy and reducing inspection downtime, it supports faster, more reliable, and adaptive semiconductor manufacturing.
